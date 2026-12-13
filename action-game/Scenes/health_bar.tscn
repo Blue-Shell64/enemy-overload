@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://duljxxwgwnjmy"]
+
+[ext_resource type="Texture2D" uid="uid://c2tclmceiglnm" path="res://Assets/Images/Blandmann/Healthbar Under.png" id="1_m34ix"]
+[ext_resource type="Script" uid="uid://dohochpqt6i7a" path="res://Scripts/health_bar.gd" id="1_qay8w"]
+[ext_resource type="Texture2D" uid="uid://bx2g1awebl6yn" path="res://Assets/Images/Blandmann/Healthbar Progress.png" id="2_qay8w"]
+
+[node name="HealthBar" type="Node2D" unique_id=1847421495]
+script = ExtResource("1_qay8w")
+
+[node name="HealthUnder" type="Sprite2D" parent="." unique_id=277467877]
+texture = ExtResource("1_m34ix")
+centered = false
+
+[node name="HealthProgress" type="Sprite2D" parent="." unique_id=825711204]
+texture = ExtResource("2_qay8w")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 100, 8)

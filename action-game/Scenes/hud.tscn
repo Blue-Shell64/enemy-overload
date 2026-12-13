@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://d8c4fidgt21i"]
+
+[node name="HUD" type="CanvasLayer" unique_id=670913399]
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=332748774]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -92.0
+offset_right = 92.0
+offset_bottom = 88.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 64
+text = "score:"
+
+[node name="StartButton" type="Button" parent="." unique_id=661063198]
+offset_right = 8.0
+offset_bottom = 8.0
